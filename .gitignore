@@ -1,0 +1,11 @@
+# Ignore Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Ignore the actual data (Recruiters want code, not Parquet files)
+data_lake/
+
+# Ignore OS junk
+.DS_Store
+Thumbs.db
